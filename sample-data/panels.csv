@@ -1,0 +1,6 @@
+panelId,location,ratedPowerW,tiltDeg,tariffPerKWh
+PV-A1,Rooftop Block A,400,13,8
+PV-A2,Rooftop Block A,400,13,8
+PV-B1,Parking Shed B,330,10,8
+PV-C1,Lab Terrace C,540,15,8
+PV-D1,North Wing Roof,400,12,8
